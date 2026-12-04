@@ -77,9 +77,7 @@ El modelo implementa una arquitectura de estrella (Star Schema), considerada la 
 
 **Relaciones del Modelo:**
 
-El modelo establece 7 relaciones 1:N activas con filtrado unidireccional, desde cada dimensión hacia FactEmpleados. DimCalendario no tiene relación directa: las medidas usan sus fechas para calcular la plantilla y las salidas de cada periodo según la fecha de salida.
-
-Las medidas se agrupan en una tabla dedicada y están documentadas con descripciones.
+El modelo establece 7 relaciones 1:N activas con filtrado unidireccional, desde cada dimensión hacia FactEmpleados. DimCalendario no tiene relación directa: las medidas usan sus fechas para calcular la plantilla y las salidas de cada periodo según la fecha de salida. Las medidas se agrupan en una tabla y están documentadas con descripciones.
 
 ## 7. 📊 INDICADORES CLAVE DE DESEMPEÑO
 
