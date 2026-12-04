@@ -43,9 +43,9 @@ El proyecto integra un stack tecnológico para la gestión, transformación y vi
 El proceso ETL (Extract, Transform, Load) implementado garantiza la calidad, consistencia e integridad de los datos.
 
 **5.1 Extracción**
-Los datos provienen del dataset público *IBM HR Analytics Employee Attrition & Performance*, un conjunto de datos ficticio creado por IBM con 1,470 empleados y 35 variables (perfil, puesto, compensación, trayectoria, clima laboral y si el empleado dejó la empresa). Se carga desde un archivo CSV.
+Los datos provienen del dataset público IBM HR Analytics Employee Attrition & Performance, un conjunto de datos ficticio creado por IBM con 1,470 empleados y 35 variables (perfil, puesto, compensación, trayectoria, clima laboral y si el empleado dejó la empresa). Se carga desde un archivo CSV.
 
-> **Nota sobre los datos:** el dataset original es una foto en un único momento y no incluye fechas. Para analizar la rotación en el tiempo se simuló una **fecha de salida** para los 237 empleados que se fueron: un día laborable entre enero de 2024 y diciembre de 2025, con más salidas en enero y en verano y un reparto anual del 45% en 2024 y 55% en 2025, que refleja el supuesto del caso de que la fuga va en aumento. Los análisis por año o mes dependen de este supuesto; el resto de resultados sale de los datos originales.
+> **Nota sobre los datos:** el dataset original no incluye fechas. Para analizar la rotación en el tiempo se simuló una **fecha de salida** para los 237 empleados que se fueron: un día laborable entre enero de 2024 y diciembre de 2025, con más salidas en enero y en verano y un reparto anual del 45% en 2024 y 55% en 2025. Los análisis por año o mes dependen de este supuesto; el resto de resultados sale de los datos originales.
 
 **5.2 Transformación**
 -	Verificación de calidad: sin valores nulos ni empleados duplicados.
